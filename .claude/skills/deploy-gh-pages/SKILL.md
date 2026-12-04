@@ -1,9 +1,6 @@
 ---
 name: deploy-gh-pages
 description: Desplegar el sitio compilado en GitHub Pages publicando la carpeta docs de la rama main con gh-pages. Commitea automaticamente los cambios pendientes con la skill git-commit, deja el working directory y el staging area limpios, prohibe crear ramas nuevas y verifica el resultado en https://danielpinedam.github.io/
-when_to_use: Usar cuando se solicite publicar, desplegar o actualizar el sitio en produccion. Triggers - "desplegar", "despliega", "deploy", "publicar el sitio", "publica en GitHub Pages", "subir a produccion", "actualizar la pagina publicada", "actualizar el portafolio en linea", "gh-pages".
-disable-model-invocation: true
-allowed-tools: Bash(git status:*) Bash(git branch:*) Bash(git rev-parse:*) Bash(git symbolic-ref:*) Bash(git fetch:*) Bash(git pull:*) Bash(git push:*) Bash(git add:*) Bash(git commit:*) Bash(git diff:*) Bash(git log:*) Bash(git ls-tree:*) Bash(git rev-list:*) Bash(pnpm run deploy:*) Bash(pnpm exec playwright-cli:*)
 ---
 
 # Desplegar en GitHub Pages
