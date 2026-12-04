@@ -1,9 +1,9 @@
-# Ejecución de Proyecto
+# Ejecución del Proyecto
 
-* Runtime: Node.js
-* Administrador de versiones: fnm
-* Manejador de paquetes: pnpm
-* Archivo de bloqueo: pnpm-lock.yaml
+* **Runtime:** Node.js 26
+* **Administrador de versiones:** pnpm, a partir de pnpm 12 no es necesario fnm ni nvm
+* **Manejador de paquetes:** pnpm
+* **Archivo de bloqueo:** pnpm-lock.yaml
 
 # Reglas Obligatorias
 * Para maquetar siempre dar prioridad a usar Tailwind, solamente en casos especiales de que exista algo que no se pueda maquetar con Tailwind entonces usar CSS modules
